@@ -1,0 +1,181 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: $color-bg-page;
+}
+
+.tabs {
+  display: flex;
+  background: $color-bg-card;
+  padding: 0 $page-padding;
+  border-bottom: 1rpx solid $color-border;
+}
+
+.tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $spacing-md 0;
+  margin-right: $spacing-xl;
+  position: relative;
+}
+
+.tabText {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+}
+
+.tabActive {
+  .tabText {
+    color: $color-primary;
+    font-weight: $font-weight-semibold;
+  }
+}
+
+.tabIndicator {
+  position: absolute;
+  bottom: 0;
+  width: 48rpx;
+  height: 4rpx;
+  background: $color-primary;
+  border-radius: 2rpx;
+}
+
+.content {
+  flex: 1;
+}
+
+.filterBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-md $page-padding;
+  gap: $spacing-sm;
+}
+
+.filterTabs {
+  display: flex;
+  gap: $spacing-sm;
+  background: #f0f5ff;
+  border-radius: $radius-round;
+  padding: 4rpx;
+}
+
+.filterTab {
+  padding: 8rpx 20rpx;
+  font-size: $font-size-sm;
+  color: $color-primary;
+  border-radius: $radius-round;
+}
+
+.filterTabActive {
+  background: $color-primary;
+  color: white;
+}
+
+.filterActions {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.addBtn {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  background: #f0f5ff;
+  padding: 8rpx 20rpx;
+  border-radius: $radius-round;
+  white-space: nowrap;
+}
+
+.sectionNote {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.recordCard {
+  margin: 0 $page-padding $spacing-md;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-card;
+}
+
+.recordHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-md;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+.recordType {
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.typeIn {
+  background: #e8ffea;
+  color: #00b42a;
+}
+
+.typeOut {
+  background: #fff7e8;
+  color: #ff7d00;
+}
+
+.receiptNo {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.recordBody {
+  padding: $spacing-md;
+}
+
+.recordRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12rpx;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.recordLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  width: 100rpx;
+  flex-shrink: 0;
+}
+
+.recordValue {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+  flex: 1;
+}
+
+.valueIn {
+  color: #00b42a;
+  font-weight: $font-weight-semibold;
+}
+
+.valueOut {
+  color: #f53f3f;
+  font-weight: $font-weight-semibold;
+}
+
+.deleteBtn {
+  padding: 4rpx 12rpx;
+  border-radius: $radius-sm;
+  background: #fff0f0;
+  margin-left: $spacing-sm;
+  flex-shrink: 0;
+}

@@ -1,0 +1,123 @@
+@use '@/styles/variables.scss' as *;
+
+.itemCard {
+  display: flex;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+  gap: $spacing-md;
+}
+
+.imageWrap {
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: $radius-sm;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.itemImage {
+  width: 100%;
+  height: 100%;
+}
+
+.itemInfo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.itemHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-sm;
+}
+
+.itemName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  @include text-ellipsis;
+  flex: 1;
+}
+
+.statusTag {
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+  flex-shrink: 0;
+}
+
+.statusText {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.statusAvailable {
+  background: linear-gradient(135deg, #e8ffea 0%, #d4ffd8 100%);
+  .statusText { color: #00b42a; }
+}
+
+.statusInUse {
+  background: linear-gradient(135deg, #e8f0ff 0%, #d4e4ff 100%);
+  .statusText { color: #165dff; }
+}
+
+.statusBorrowed {
+  background: linear-gradient(135deg, #fff7e8 0%, #ffefd4 100%);
+  .statusText { color: #ff7d00; }
+}
+
+.statusMaintenance {
+  background: #fff0f0;
+  .statusText { color: #f53f3f; }
+}
+
+.statusScrap {
+  background: #f5f5f5;
+  .statusText { color: #86909c; }
+}
+
+.statusUnknown {
+  background: #f5f5f5;
+  .statusText { color: #86909c; }
+}
+
+.itemModel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.itemMeta {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  @include text-ellipsis;
+}
+
+.itemFooter {
+  margin-top: auto;
+}
+
+.itemQuantity {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.normalStock {
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.lowStock {
+  color: $color-error;
+  font-weight: $font-weight-semibold;
+}
+
+.lowStockHint {
+  font-size: $font-size-xs;
+  color: $color-error;
+}

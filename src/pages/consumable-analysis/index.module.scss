@@ -1,0 +1,249 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+// ===== Header Section =====
+.headerSection {
+  background: linear-gradient(135deg, #165dff 0%, #4080ff 50%, #6699ff 100%);
+  padding: $spacing-lg $page-padding;
+  color: white;
+}
+
+.headerTitle {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-md;
+  display: block;
+}
+
+.headerStats {
+  display: flex;
+  gap: $spacing-lg;
+}
+
+.headerStatItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rpx;
+}
+
+.headerStatValue {
+  font-size: 48rpx;
+  font-weight: $font-weight-bold;
+}
+
+.headerStatLabel {
+  font-size: $font-size-xs;
+  opacity: 0.85;
+}
+
+// ===== Chart Card =====
+.chartCard {
+  margin: $spacing-md $page-padding;
+  background: #ffffff;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+
+.cardTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: #1d2129;
+  margin-bottom: $spacing-sm;
+  display: block;
+}
+
+.cardSubtitle {
+  font-size: $font-size-sm;
+  color: #86909c;
+  margin-bottom: $spacing-md;
+  display: block;
+}
+
+// ===== Trend Chart (折线趋势图) =====
+.trendChart {
+  position: relative;
+  width: 100%;
+  height: 360rpx;
+  padding: 40rpx 0 0 0;
+}
+
+.trendSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.trendArea {
+  fill: rgba(59, 125, 216, 0.08);
+}
+
+.trendLine {
+  fill: none;
+  stroke: #3B7DD8;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.trendDot {
+  fill: #3B7DD8;
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.trendDotActive {
+  fill: #F26419;
+  stroke: #ffffff;
+  stroke-width: 3;
+  r: 6;
+}
+
+.trendLabels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8rpx;
+  padding: 0 10rpx;
+}
+
+.trendLabel {
+  font-size: 18rpx;
+  color: #86909c;
+  text-align: center;
+  flex: 1;
+}
+
+// ===== Bar Chart (柱状图) =====
+.barChartContainer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 320rpx;
+  padding: 0 10rpx;
+  border-bottom: 2rpx solid #e8e8e8;
+  margin-bottom: 16rpx;
+}
+
+.barWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.bar {
+  width: 48rpx;
+  border-radius: 6rpx 6rpx 0 0;
+  min-height: 4rpx;
+  transition: height 0.5s ease;
+  position: relative;
+}
+
+.barValue {
+  position: absolute;
+  top: -36rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 20rpx;
+  color: #4e5969;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.barLabel {
+  margin-top: 8rpx;
+  font-size: 20rpx;
+  color: #86909c;
+  text-align: center;
+}
+
+// ===== Pie Chart (饼图) =====
+.pieChartContainer {
+  display: flex;
+  align-items: center;
+  gap: $spacing-lg;
+  padding: $spacing-sm 0;
+}
+
+.pieWrapper {
+  position: relative;
+  width: 240rpx;
+  height: 240rpx;
+  flex-shrink: 0;
+}
+
+.pieChart {
+  width: 240rpx;
+  height: 240rpx;
+  border-radius: 50%;
+  position: relative;
+}
+
+.pieCenterText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.pieCenterValue {
+  font-size: 36rpx;
+  font-weight: $font-weight-bold;
+  color: #1d2129;
+  display: block;
+}
+
+.pieCenterLabel {
+  font-size: 20rpx;
+  color: #86909c;
+  display: block;
+  margin-top: 4rpx;
+}
+
+.pieLegend {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.legendDot {
+  width: 20rpx;
+  height: 20rpx;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legendLabel {
+  font-size: 24rpx;
+  color: #4e5969;
+  flex: 1;
+}
+
+.legendValue {
+  font-size: 24rpx;
+  color: #1d2129;
+  font-weight: 500;
+}
+
+// ===== Color Classes for Bars =====
+.barColor0 { background: #3B7DD8; }
+.barColor1 { background: #5BC0EB; }
+.barColor2 { background: #86BC42; }
+.barColor3 { background: #F6AE2D; }
+.barColor4 { background: #F26419; }
+.barColor5 { background: #3B7DD8; }
+.barColor6 { background: #5BC0EB; }

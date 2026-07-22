@@ -1,0 +1,159 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.tabBar {
+  display: flex;
+  background: $color-bg-card;
+  border-bottom: 1rpx solid $color-border;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: $spacing-md 0;
+  position: relative;
+}
+
+.tabActive {
+  .tabText { color: $color-primary; font-weight: $font-weight-semibold; }
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60rpx;
+    height: 4rpx;
+    background: $color-primary;
+    border-radius: 2rpx;
+  }
+}
+
+.tabText {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+}
+
+.content {
+  flex: 1;
+}
+
+.section {
+  margin: $spacing-md $page-padding;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+  display: block;
+}
+
+.settingItem {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: $shadow-card;
+}
+
+.settingLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+}
+
+.settingLabel {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.settingDesc {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.aboutSection {
+  text-align: center;
+  padding: 60rpx $page-padding $spacing-lg;
+}
+
+.aboutLogo {
+  font-size: 96rpx;
+  margin-bottom: $spacing-lg;
+}
+
+.aboutTitle {
+  font-size: 36rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  display: block;
+  margin-bottom: $spacing-sm;
+}
+
+.aboutSubtitle {
+  font-size: 28rpx;
+  color: $color-text-tertiary;
+  display: block;
+  margin-bottom: $spacing-sm;
+}
+
+.version {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  display: block;
+}
+
+
+.aboutCard {
+  margin: 0 $page-padding $spacing-md;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.aboutCardLabel {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+  display: block;
+}
+
+.aboutCardText {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  line-height: 1.8;
+  display: block;
+}
+
+.aboutLink {
+  font-size: $font-size-md;
+  color: $color-primary;
+  text-decoration: underline;
+  cursor: pointer;
+  display: block;
+  margin-bottom: $spacing-sm;
+  word-break: break-all;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.aboutCardHint {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  line-height: 1.6;
+  display: block;
+}

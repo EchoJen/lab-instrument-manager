@@ -1,0 +1,352 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  padding: $spacing-md 0;
+}
+
+.headerBanner {
+  margin: 0 $page-padding $spacing-md;
+  background: linear-gradient(135deg, #165dff 0%, #4080ff 50%, #6699ff 100%);
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  color: $color-text-white;
+}
+
+.greeting {
+  font-size: 32rpx;
+  font-weight: $font-weight-semibold;
+  line-height: 1.4;
+}
+
+.statCard3x2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+  margin: $spacing-md $page-padding;
+}
+
+.statCardItem {
+  display: flex;
+  align-items: center;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+  gap: $spacing-md;
+}
+
+.statIcon {
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 28rpx;
+  @include flex-center;
+  font-size: 28rpx;
+  flex-shrink: 0;
+}
+
+.statInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+}
+
+.statTitle {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.statValueWrap {
+  display: flex;
+  align-items: baseline;
+  gap: 4rpx;
+}
+
+.statValue {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-semibold;
+  line-height: 1;
+}
+
+.statUnit {
+  font-size: $font-size-xs;
+}
+
+.section {
+  margin: $spacing-md $page-padding;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-md;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.moreBtn {
+  font-size: $font-size-sm;
+  color: $color-primary;
+}
+
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $spacing-sm;
+  margin: $spacing-md $page-padding;
+}
+
+.actionItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $spacing-md 0;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  box-shadow: $shadow-card;
+}
+
+.actionIcon {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 32rpx;
+  @include flex-center;
+  font-size: 32rpx;
+  margin-bottom: $spacing-sm;
+}
+
+.actionText {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.pendingList {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.pendingItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-sm 0;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.pendingInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+}
+
+.pendingName {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.pendingDesc {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.pendingBadge {
+  font-size: $font-size-xs;
+  color: $color-error;
+  background: #fff0f0;
+  padding: 4rpx 12rpx;
+  border-radius: $radius-round;
+}
+
+// ========== 自定义待办提醒 ==========
+.todoHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.todoBadge {
+  background: $color-error;
+  color: white;
+  font-size: 20rpx;
+  padding: 2rpx 12rpx;
+  border-radius: $radius-round;
+  min-width: 28rpx;
+  text-align: center;
+}
+
+.addTodoBtn {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  padding: 6rpx 0;
+}
+
+.emptyTodo {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: 48rpx 0;
+  text-align: center;
+  box-shadow: $shadow-card;
+}
+
+.emptyTodoText {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.todoList {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: 0 $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.todoItem {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  padding: $spacing-md 0;
+  border-bottom: 1rpx solid $color-divider;
+  min-height: 88rpx;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.todoCompleted {
+  opacity: 0.6;
+}
+
+.todoCheckbox {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  border: 2rpx solid $color-divider;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.todoCheckboxChecked {
+  background: #00b42a;
+  border-color: #00b42a;
+  color: white;
+}
+
+.todoContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+  min-width: 0;
+}
+
+.todoText {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+
+  .todoCompleted & {
+    text-decoration: line-through;
+    color: $color-text-tertiary;
+  }
+}
+
+.todoTime {
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}
+
+.todoActions {
+  display: flex;
+  gap: 12rpx;
+  flex-shrink: 0;
+}
+
+.todoActionBtn {
+  font-size: 32rpx;
+  padding: 4rpx;
+  cursor: pointer;
+  opacity: 0.7;
+
+  &:active {
+    opacity: 1;
+  }
+}
+
+// ========== 新增/编辑待办弹窗 ==========
+.todoModalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+
+.todoModal {
+  width: 85%;
+  max-width: 600rpx;
+  background: $color-bg-card;
+  border-radius: 28rpx;
+  padding: 36rpx 32rpx;
+}
+
+.todoModalTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-lg;
+  text-align: center;
+}
+
+.todoModalInput {
+  background: $color-bg-page;
+  border: 2rpx solid $color-divider;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  font-size: $font-size-md;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: $spacing-lg;
+}
+
+.todoModalBtns {
+  display: flex;
+  gap: $spacing-md;
+}
+
+.todoModalBtn {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx;
+  border-radius: $radius-md;
+  font-size: $font-size-md;
+  background: $color-bg-page;
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.todoModalBtnPrimary {
+  background: $color-primary;
+  color: white;
+}

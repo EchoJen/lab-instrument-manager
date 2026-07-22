@@ -1,0 +1,142 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.headerInfo {
+  padding: $spacing-md $page-padding;
+}
+
+.headerText {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.addBtn {
+  margin: 0 $page-padding $spacing-md;
+  height: 80rpx;
+  border: 2rpx dashed $color-primary;
+  border-radius: $radius-md;
+  @include flex-center;
+  gap: $spacing-sm;
+  background: rgba(22, 93, 255, 0.03);
+}
+
+.addBtnIcon {
+  font-size: 32rpx;
+  color: $color-primary;
+  font-weight: $font-weight-semibold;
+}
+
+.addBtnText {
+  font-size: $font-size-md;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+}
+
+.userCard {
+  margin: 0 $page-padding $spacing-md;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.userCardLeft {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  flex: 1;
+  min-width: 0;
+}
+
+.avatar {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #165dff, #4080ff);
+  color: white;
+  font-size: 36rpx;
+  font-weight: $font-weight-semibold;
+  @include flex-center;
+  flex-shrink: 0;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+  min-width: 0;
+}
+
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.userName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.systemBadge {
+  font-size: 18rpx;
+  color: #ff7d00;
+  background: #fff7e8;
+  padding: 2rpx 10rpx;
+  border-radius: $radius-round;
+  flex-shrink: 0;
+}
+
+.userDept {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.userContact {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.userCardRight {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.actionGroup {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.roleTag {
+  padding: 8rpx 20rpx;
+  border-radius: $radius-round;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.deleteBtn {
+  padding: 4rpx 12rpx;
+  border-radius: $radius-sm;
+  background: #fff0f0;
+}
+
+.tipSection {
+  padding: $spacing-lg $page-padding;
+  text-align: center;
+}
+
+.tipText {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}

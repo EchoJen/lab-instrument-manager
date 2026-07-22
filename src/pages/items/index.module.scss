@@ -1,0 +1,174 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: $color-bg-page;
+}
+
+.searchArea {
+  padding: $spacing-md $page-padding;
+  background: $color-bg-page;
+}
+
+.categoryBar {
+  white-space: nowrap;
+  padding: 0 $page-padding;
+  background: $color-bg-page;
+}
+
+.categoryList {
+  display: inline-flex;
+  gap: $spacing-sm;
+  padding-bottom: 0;
+}
+
+.categoryItem {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $spacing-sm $spacing-md;
+  position: relative;
+}
+
+.categoryName {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+}
+
+.categoryActive {
+  .categoryName {
+    color: $color-primary;
+    font-weight: $font-weight-semibold;
+  }
+}
+
+.activeIndicator {
+  width: 32rpx;
+  height: 4rpx;
+  background: $color-primary;
+  border-radius: 2rpx;
+  margin-top: $spacing-xs;
+}
+
+.statusFilter {
+  padding: $spacing-sm $page-padding;
+  background: $color-bg-page;
+}
+
+.statusScroll {
+  white-space: nowrap;
+}
+
+.statusList {
+  display: inline-flex;
+  gap: $spacing-sm;
+}
+
+.statusItem {
+  display: inline-flex;
+  padding: 8rpx 20rpx;
+  background: #f0f5ff;
+  border-radius: $radius-round;
+}
+
+.statusLabel {
+  font-size: $font-size-xs;
+  color: $color-primary;
+}
+
+.statusItemActive {
+  background: $color-primary !important;
+  .statusLabel {
+    color: white !important;
+  }
+}
+
+.itemList {
+  flex: 1;
+  padding: 0 $page-padding;
+}
+
+.itemCardWrap {
+  margin-bottom: 0;
+}
+
+.swipeableItem {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+.itemContent {
+  position: relative;
+  z-index: 2;
+  background: $color-bg-page;
+}
+
+.itemContentSwiped {
+  transform: translateX(-140rpx);
+}
+
+.swipeDeleteBtn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 140rpx;
+  background: #f53f3f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  border-radius: 0 16rpx 16rpx 0;
+}
+
+.swipeDeleteText {
+  color: white;
+  font-size: 28rpx;
+  font-weight: $font-weight-medium;
+}
+
+.emptyState {
+  @include flex-center;
+  flex-direction: column;
+  padding: 120rpx 0;
+}
+
+.emptyIcon {
+  font-size: 96rpx;
+  margin-bottom: $spacing-md;
+}
+
+.emptyText {
+  font-size: $font-size-md;
+  color: $color-text-tertiary;
+}
+
+.fab {
+  position: fixed;
+  right: 32rpx;
+  bottom: 160rpx;
+  width: 120rpx;
+  height: 120rpx;
+  background: linear-gradient(135deg, #165dff 0%, #4080ff 100%);
+  border-radius: 60rpx;
+  @include flex-center;
+  flex-direction: column;
+  box-shadow: 0 4rpx 20rpx rgba(22, 93, 255, 0.3);
+  z-index: 100;
+}
+
+.fabIcon {
+  font-size: 40rpx;
+  color: white;
+  line-height: 1;
+}
+
+.fabText {
+  font-size: 20rpx;
+  color: white;
+  margin-top: 4rpx;
+}

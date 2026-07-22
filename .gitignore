@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.swc/
+.pai/
+.auth/
+.gh-config/
+*.log
+.DS_Store
+Thumbs.db
+*.local

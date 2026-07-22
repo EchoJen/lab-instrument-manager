@@ -1,0 +1,204 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: $spacing-md 0;
+}
+
+.section {
+  margin: 0 $page-padding $spacing-md;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-md;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+}
+
+.chartCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-xl $spacing-md $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.chartTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  margin-bottom: $spacing-lg;
+}
+
+.chartBars {
+  display: flex;
+  align-items: flex-end;
+  gap: 16rpx;
+  height: 260rpx;
+  padding-top: $spacing-md;
+}
+
+.barGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.bar {
+  width: 60rpx;
+  border-radius: 8rpx 8rpx 0 0;
+  min-height: 8rpx;
+  transition: height 0.3s ease;
+}
+
+.barLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.barValue {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.valueGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+}
+
+.valueItem {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+  text-align: center;
+}
+
+.valueTitle {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-sm;
+  display: block;
+}
+
+.valueNumber {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  display: block;
+}
+
+.exportBtn {
+  margin: $spacing-lg $page-padding;
+  height: 88rpx;
+  background: linear-gradient(135deg, #165dff 0%, #4080ff 100%);
+  border-radius: $radius-button;
+  @include flex-center;
+  color: white;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  box-shadow: 0 4rpx 16rpx rgba(22, 93, 255, 0.25);
+}
+
+.zoomOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx;
+}
+
+.zoomContainer {
+  width: 100%;
+  max-height: 80vh;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.zoomHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-md;
+  background: $color-primary;
+}
+
+.zoomTitle {
+  color: white;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}
+
+.zoomClose {
+  width: 60rpx;
+  height: 60rpx;
+  @include flex-center;
+}
+
+.zoomBody {
+  padding: $spacing-xl $spacing-lg;
+  overflow-y: auto;
+}
+
+.zoomChartBars {
+  display: flex;
+  align-items: flex-end;
+  gap: 20rpx;
+  height: 400rpx;
+  padding-top: $spacing-md;
+}
+
+.zoomBarGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.zoomBar {
+  width: 80rpx;
+  border-radius: 8rpx 8rpx 0 0;
+  min-height: 8rpx;
+}
+
+.zoomBarValue {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.zoomBarLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  text-align: center;
+  white-space: nowrap;
+}

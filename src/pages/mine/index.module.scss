@@ -1,0 +1,232 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: $spacing-md 0;
+}
+
+.userCard {
+  margin: 0 $page-padding $spacing-md;
+  background: linear-gradient(135deg, #165dff 0%, #4080ff 100%);
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  color: white;
+}
+
+.userAvatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48rpx;
+  border: 3rpx solid rgba(255,255,255,0.3);
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.userInfo {
+  flex: 1;
+}
+
+.userName {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+}
+
+.roleBadge {
+  font-size: 20rpx;
+  background: rgba(255,255,255,0.2);
+  padding: 2rpx 12rpx;
+  border-radius: 20rpx;
+  margin-left: 12rpx;
+  vertical-align: middle;
+}
+
+.logoutBtn {
+  width: 80rpx;
+  height: 52rpx;
+  border-radius: 26rpx;
+  border: 2rpx solid rgba(255,255,255,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.menuGroup {
+  margin: 0 $page-padding $spacing-md;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-card;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-md;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.menuLeft {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}
+
+.menuIcon {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: $radius-sm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+}
+
+.menuTitle {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+}
+
+.menuRight {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.badge {
+  background: $color-error;
+  color: white;
+  font-size: 20rpx;
+  padding: 2rpx 10rpx;
+  border-radius: $radius-round;
+  min-width: 28rpx;
+  text-align: center;
+}
+
+.arrow {
+  font-size: 24rpx;
+  opacity: 0.5;
+}
+
+.version {
+  text-align: center;
+  padding: $spacing-lg;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+// ========== 遮罩层（独立定位，不含子元素） ==========
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+// ========== 操作菜单 / 账户切换（独立于 overlay 的底部弹出面板） ==========
+.actionSheetWrapper {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+  display: flex;
+  justify-content: center;
+}
+
+.actionSheet {
+  width: 100%;
+  max-width: 750rpx;
+  background: $color-bg-card;
+  border-radius: 32rpx 32rpx 0 0;
+  padding: 0 0 env(safe-area-inset-bottom, 20rpx);
+}
+
+.actionSheetTitle {
+  text-align: center;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  padding: 30rpx;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+.actionItem {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 28rpx 30rpx;
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  border-bottom: 1rpx solid $color-divider;
+  cursor: pointer;
+
+  &:active {
+    background: rgba(0,0,0,0.05);
+  }
+}
+
+.actionIcon {
+  font-size: 36rpx;
+  width: 50rpx;
+  text-align: center;
+}
+
+.actionCancel {
+  text-align: center;
+  padding: 28rpx;
+  font-size: $font-size-md;
+  color: $color-text-tertiary;
+  cursor: pointer;
+  font-weight: $font-weight-semibold;
+
+  &:active {
+    background: rgba(0,0,0,0.05);
+  }
+}
+
+// ========== 账户切换列表 ==========
+.switchUserAvatar {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: #e8f0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  color: #165dff;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.switchAvatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

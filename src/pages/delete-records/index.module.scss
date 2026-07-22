@@ -1,0 +1,130 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.headerInfo {
+  padding: $spacing-md $page-padding;
+}
+
+.headerText {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.filterBar {
+  padding: 0 $page-padding $spacing-sm;
+  white-space: nowrap;
+}
+
+.filterList {
+  display: inline-flex;
+  gap: $spacing-sm;
+}
+
+.filterItem {
+  display: inline-flex;
+  padding: 6rpx 20rpx;
+  border-radius: $radius-round;
+  background: #f0f5ff;
+}
+
+.filterActive {
+  background: $color-primary;
+  .filterText { color: white; }
+}
+
+.filterText {
+  font-size: $font-size-xs;
+  color: $color-primary;
+}
+
+.list {
+  flex: 1;
+  padding: 0 $page-padding;
+}
+
+.emptyState {
+  @include flex-center;
+  flex-direction: column;
+  padding: 120rpx 0;
+  gap: $spacing-md;
+}
+
+.emptyText {
+  font-size: $font-size-md;
+  color: $color-text-tertiary;
+}
+
+.recordCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  margin-bottom: $spacing-md;
+  overflow: hidden;
+  box-shadow: $shadow-card;
+}
+
+.recordHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-sm $spacing-md;
+  border-bottom: 1rpx solid $color-divider;
+}
+
+.recordTypeBadge {
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+  background: #fff7e8;
+  color: #ff7d00;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.restoredTag {
+  font-size: $font-size-xs;
+  color: #00b42a;
+  background: #e8ffea;
+  padding: 4rpx 12rpx;
+  border-radius: $radius-round;
+}
+
+.recordBody {
+  padding: $spacing-md;
+}
+
+.recordName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.recordDetail {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.recordTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  display: block;
+}
+
+.recordActions {
+  display: flex;
+  gap: $spacing-md;
+  padding: $spacing-sm $spacing-md;
+  border-top: 1rpx solid $color-divider;
+}
+
+.actionBtn {
+  padding: 6rpx 20rpx;
+  border-radius: $radius-sm;
+  background: #f7f8fa;
+}

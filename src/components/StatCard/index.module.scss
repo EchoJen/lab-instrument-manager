@@ -1,0 +1,47 @@
+@use '@/styles/variables.scss' as *;
+
+.statCard {
+  flex: 1;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6rpx;
+    height: 100%;
+    background: var(--stat-color, $color-primary);
+    border-radius: 3rpx;
+  }
+}
+
+.statTitle {
+  display: block;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-sm;
+}
+
+.statValueWrap {
+  display: flex;
+  align-items: baseline;
+  gap: 4rpx;
+}
+
+.statValue {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-semibold;
+  color: var(--stat-color, $color-primary);
+  line-height: 1;
+}
+
+.statUnit {
+  font-size: $font-size-sm;
+  color: var(--stat-color, $color-primary);
+}
