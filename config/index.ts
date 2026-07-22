@@ -6,7 +6,7 @@ import vitePluginImp from 'vite-plugin-imp';
 // https://taro-docs.jd.com/docs/next/config#defineconfig-辅助函数
 export default defineConfig<'webpack5'>(async (merge, { command, mode }) => {
   const baseConfig: UserConfigExport<'webpack5'> = {
-    projectName: 'taro_template',
+    projectName: '实验室仪器与耗材管理系统',
     date: '2025-12-10',
     designWidth: 375,
     deviceRatio: {
@@ -54,7 +54,7 @@ export default defineConfig<'webpack5'>(async (merge, { command, mode }) => {
       },
     },
     h5: {
-      publicPath: '/',
+      publicPath: './',
       staticDirectory: 'static',
       output: {
         filename: 'js/[name].[hash:8].js',
